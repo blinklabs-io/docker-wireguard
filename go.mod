@@ -3,7 +3,7 @@ module github.com/blinklabs-io/docker-wireguard
 go 1.26.10
 
 require (
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/prometheus/client_golang v1.25.0
 )
 
